@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Ghulam Raza | Fashion Designer</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+
+{
+margin:0;
+padding:0;
+box-sizing:border-box;
+scroll-behavior:smooth;
+}
+
+body{
+font-family:Poppins;
+background:#0f0f0f;
+color:white;
+}
+
+/ Navigation /
+
+nav{
+position:fixed;
+top:0;
+width:100%;
+display:flex;
+justify-content:center;
+gap:40px;
+padding:15px;
+background:rgba(0,0,0,0.7);
+backdrop-filter:blur(10px);
+z-index:1000;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+font-weight:500;
+}
+
+/ Hero Section /
+
+header{
+height:100vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+background:linear-gradient(135deg,#ff2d55,#7b2ff7,#00c6ff);
+background-size:400% 400%;
+animation:gradient 12s ease infinite;
+}
+
+@keyframes gradient{
+0%{background-position:0%}
+50%{background-position:100%}
+100%{background-position:0%}
+}
+
+header h1{
+font-family:'Playfair Display';
+font-size:60px;
+}
+
+header p{
+font-size:20px;
+margin-top:10px;
+}
+
+/ Sections /
+
+section{
+padding:100px 10%;
+}
+
+h2{
+font-family:'Playfair Display';
+font-size:40px;
+text-align:center;
+margin-bottom:40px;
+}
+
+/ About /
+
+.about{
+max-width:800px;
+margin:auto;
+text-align:center;
+line-height:1.8;
+}
+
+/ Skills /
+
+.skills{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:20px;
+}
+
+.skill{
+background:#1f1f1f;
+padding:25px;
+border-radius:12px;
+text-align:center;
+}
+
+/ Gallery /
+
+.gallery{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+}
+
+.gallery img{
+width:100%;
+border-radius:10px;
+transition:0.4s;
+}
+
+.gallery img:hover{
+transform:scale(1.05);
+}
+
+/ Projects /
+
+.project{
+background:#1a1a1a;
+padding:25px;
+border-radius:10px;
+}
+
+/ Contact /
+
+.contact{
+text-align:center;
+}
+
+/ Footer */
+
+footer{
+text-align:center;
+padding:30px;
+background:#111;
+margin-top:40px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<!-- Navigation -->
+
+<nav>
+
+<a href="#about">About</a>
+<a href="#skills">Skills</a>
+<a href="#portfolio">Portfolio</a>
+<a href="#ai">AI Fashion</a>
+<a href="#startup">Croquis Vogue</a>
+<a href="#contact">Contact</a>
+
+</nav>
+
+<!-- Hero -->
+
+<header>
+
+<h1>Ghulam Raza</h1>
+
+<p>Fashion & Textile Designer | Cultural & AI Visionary</p>
+
+</header>
+
+<!-- About -->
+
+<section id="about">
+
+<h2>About Me</h2>
+
+<p class="about">
+
+Innovative Fashion & Textile Designer dedicated to blending cultural heritage
+with modern digital technology. My work explores AI-assisted fashion design,
+textile innovation and sustainable creative practices.
+
+I focus on transforming traditional cultural motifs into modern fashion
+through digital design, storytelling and experimental fashion concepts.
+
+</p>
+
+</section>
+
+<!-- Skills -->
+
+<section id="skills">
+
+<h2>Skills</h2>
+
+<div class="skills">
+
+<div class="skill">AI Fashion Design</div>
+<div class="skill">Digital Textile Printing</div>
+<div class="skill">Fashion Illustration</div>
+<div class="skill">CAD & Trend Research</div>
+<div class="skill">Cultural Motif Digitization</div>
+<div class="skill">Sustainable Fashion</div>
+<div class="skill">Photography & Videography</div>
+<div class="skill">Creative Direction</div>
+
+</div>
+
+</section>
+
+<!-- Portfolio -->
+
+<section id="portfolio">
+
+<h2>Fashion Lookbook</h2>
+
+<div class="gallery">
+
+<img src="images/design1.jpg">
+<img src="images/design2.jpg">
+<img src="images/design3.jpg">
+<img src="images/design4.jpg">
+<img src="images/design5.jpg">
+<img src="images/design6.jpg">
+
+</div>
+
+</section>
+
+<!-- AI Fashion -->
+
+<section id="ai">
+
+<h2>AI Fashion Concepts</h2>
+
+<p class="about">
+
+Exploring the future of fashion through artificial intelligence,
+digital garment visualization and experimental design concepts.
+
+My AI fashion work combines cultural aesthetics with futuristic
+design thinking to create innovative fashion narratives.
+
+</p>
+
+</section>
+
+<!-- Startup -->
+
+<section id="startup">
+
+<h2>Croquis Vogue</h2>
+
+<div class="project">
+
+<p>
+
+Croquis Vogue is a fashion technology startup concept focused on
+customization entrepreneurship and the modernization of fashion
+through digital tools and AI assisted design systems.
+
+</p>
+
+</div>
+
+</section>
+
+<!-- Contact -->
+
+<section id="contact">
+
+<h2>Contact</h2>
+
+<div class="contact">
+
+<p>Email: ghulamrazabaig032150@gmail.com</p>
+
+<p>Phone: +92 312 8146770</p>
+
+<p>Brand Website: GhulamRaza.design</p>
+
+</div>
+
+</section>
+
+<!-- Footer -->
+
+<footer>
+
+<p>© 2026 GhulamRaza.design</p>
+
+</footer>
+
+</body>
+
+</html
